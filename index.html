@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Polash AI OS — a calm workspace for chat, notes, tasks, translation and code, in English, বাংলা and Banglish." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23e0572a'/%3E%3Ccircle cx='24' cy='24' r='7' fill='%23fff7ed'/%3E%3C/svg%3E" />
+    <title>Polash AI OS — Your calm workspace</title>
+    <script>
+      try {
+        var t = JSON.parse(localStorage.getItem('polash_os_theme_v1') || '"light"');
+        if (t === 'dark') document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
